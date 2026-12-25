@@ -1,0 +1,9 @@
+node_modules
+dist
+server/.env
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Local database files (built-in MongoDB)
+server/data
+server/.jwt-secret
